@@ -1,0 +1,14 @@
+com\grocery\comparator\dto\StorePriceInfo.class
+com\grocery\comparator\dto\PriceComparisonResponse.class
+com\grocery\comparator\entity\Product.class
+com\grocery\comparator\entity\Store.class
+com\grocery\comparator\config\DataInitializer.class
+com\grocery\comparator\service\PriceComparisonService.class
+com\grocery\comparator\repository\StorePriceRepository.class
+com\grocery\comparator\repository\StoreRepository.class
+com\grocery\comparator\dto\ProductPriceInfo.class
+com\grocery\comparator\controller\PriceComparisonController.class
+com\grocery\comparator\entity\StorePrice.class
+com\grocery\comparator\SmartGroceryPriceComparatorApplication.class
+com\grocery\comparator\dto\StorePricesResponse.class
+com\grocery\comparator\repository\ProductRepository.class

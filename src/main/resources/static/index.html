@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Grocery Price Comparator</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Landing Page -->
+    <div id="landing-page" class="page active">
+        <div class="container">
+            <!-- Header -->
+            <header class="header">
+                <div class="logo">
+                    <i class="fas fa-shopping-cart"></i>
+                    <h1>Smart Grocery Price Comparator</h1>
+                </div>
+            </header>
+
+            <!-- Hero Section -->
+            <main class="hero">
+                <div class="hero-content">
+                    <h2 class="hero-title">
+                        Find the Best Grocery Prices
+                        <span class="highlight">Instantly</span>
+                    </h2>
+                    <p class="hero-description">
+                        Compare prices across multiple stores and save money on your grocery shopping. 
+                        Get instant price comparisons for all your favorite products.
+                    </p>
+                    
+                    <!-- Features Grid -->
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-search"></i>
+                            <h3>Smart Search</h3>
+                            <p>Find products across all stores with intelligent search</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-chart-line"></i>
+                            <h3>Price Comparison</h3>
+                            <p>Compare prices side-by-side from multiple retailers</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-trophy"></i>
+                            <h3>Best Deals</h3>
+                            <p>Automatically highlight the cheapest options</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-calculator"></i>
+                            <h3>Total Savings</h3>
+                            <p>Calculate total cost and potential savings</p>
+                        </div>
+                    </div>
+
+                    <!-- Call to Action -->
+                    <div class="cta-section">
+                        <button id="get-started-btn" class="cta-button">
+                            <i class="fas fa-rocket"></i>
+                            Get Started
+                        </button>
+                        <p class="cta-subtitle">Start comparing prices in seconds</p>
+                    </div>
+                </div>
+
+                <!-- Hero Image/Illustration -->
+                <div class="hero-image">
+                    <div class="illustration">
+                        <i class="fas fa-store"></i>
+                        <i class="fas fa-tags"></i>
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                </div>
+            </main>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <p>&copy; 2024 Smart Grocery Price Comparator. Save money, shop smart.</p>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Comparison Page -->
+    <div id="comparison-page" class="page">
+        <div class="container">
+            <!-- Header -->
+            <header class="header">
+                <div class="logo">
+                    <i class="fas fa-shopping-cart"></i>
+                    <h1>Price Comparator</h1>
+                </div>
+                <button id="back-to-landing" class="back-button">
+                    <i class="fas fa-arrow-left"></i>
+                    Back to Home
+                </button>
+            </header>
+
+            <!-- Main Content -->
+            <main class="comparison-main">
+                <div class="comparison-header">
+                    <h2>Compare Grocery Prices</h2>
+                    <p>Enter the products you want to compare and find the best deals</p>
+                </div>
+
+                <!-- Input Section -->
+                <div class="input-section">
+                    <div class="input-group">
+                        <label for="product-input">Enter Products (one per line):</label>
+                        <textarea 
+                            id="product-input" 
+                            placeholder="Enter product names, one per line:&#10;Banana&#10;Milk&#10;Bread&#10;Eggs&#10;Chicken&#10;Rice&#10;Apple&#10;Potato&#10;Onion&#10;Paneer"
+                            rows="6"
+                        ></textarea>
+                    </div>
+                    
+                    <div class="button-group">
+                        <button id="compare-btn" class="compare-button">
+                            <i class="fas fa-search"></i>
+                            Compare Prices
+                        </button>
+                        <button id="clear-btn" class="clear-button">
+                            <i class="fas fa-trash"></i>
+                            Clear
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Loading Indicator -->
+                <div id="loading" class="loading hidden">
+                    <div class="spinner"></div>
+                    <p>Comparing prices...</p>
+                </div>
+
+                <!-- Results Section -->
+                <div id="results-section" class="results-section hidden">
+                    <div class="results-header">
+                        <h3>Price Comparison Results</h3>
+                        <div id="total-savings" class="total-savings"></div>
+                    </div>
+                    
+                    <div id="results-table" class="results-table-container">
+                        <!-- Results table will be populated here -->
+                    </div>
+                </div>
+
+                <!-- Error Section -->
+                <div id="error-section" class="error-section hidden">
+                    <div class="error-content">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <h3>Oops! Something went wrong</h3>
+                        <p id="error-message">Please try again later.</p>
+                        <button id="retry-btn" class="retry-button">
+                            <i class="fas fa-redo"></i>
+                            Try Again
+                        </button>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
